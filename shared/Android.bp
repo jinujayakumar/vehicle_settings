@@ -1,0 +1,13 @@
+android_library {
+    name: "MyApplicationShared",
+    srcs: [
+        "src/main/java/**/*.kt",
+        "src/main/java/**/*.java",
+    ],
+    resource_dirs: ["src/main/res"],
+    manifest: "src/main/AndroidManifest.xml",
+    static_libs: [
+        "androidx.car.app_app",
+    ],
+    sdk_version: "current",
+}

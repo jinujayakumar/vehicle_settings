@@ -1,0 +1,15 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+.name
+AndroidProjectSystem.xml
+compiler.xml
+deploymentTargetSelector.xml
+deviceManager.xml
+emulatorDisplays.xml
+gradle.xml
+misc.xml
+runConfigurations.xml
+studiobot.xml
+vcs.xml
+inspectionProfiles
